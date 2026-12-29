@@ -25,20 +25,24 @@ owid-energy-075306005389/
 │       ├── elec_sources_306005389.csv
 │       ├── corr_matrix_306005389.csv
 │       └── phase1_stats_306005389.json
+├── notebooks/
+│   ├── phase1.ipynb                  # Kiểm thử & báo cáo Phase 1
+│   └── phase2.ipynb                  # Phase 2: 5 nhóm biểu đồ, giải trình & phản biện
 ├── reports/
-│   └── figures/                      # Biểu đồ Phase 2
+│   └── figures/                      # Biểu đồ Phase 2 (6 PNG tĩnh + 7 HTML tương tác)
 └── src/
     ├── __init__.py
     ├── config_075306005389.py        # Cấu hình đường dẫn & tham số MSSV
     ├── preprocessing_075306005389.py # Phase 1: 6 bước tiền xử lý dữ liệu
-    └── visualize_075306005389.py     # Phase 2: trực quan hóa (chưa triển khai)
+    └── visualize_075306005389.py     # Phase 2: 5 nhóm biểu đồ Seaborn/Matplotlib & Plotly
 ```
 
-## Cài đặt & chạy Phase 1
+## Cài đặt & chạy Phase 1 + Phase 2
 
 ```bash
 pip install -r requirements.txt
-py -3.14 src/preprocessing_075306005389.py
+python src/preprocessing_075306005389.py
+python src/visualize_075306005389.py
 ```
 
 ## Bộ số thống kê `primary_energy_consumption` (lưu cho Câu 1 — Phase 2)
@@ -55,3 +59,9 @@ py -3.14 src/preprocessing_075306005389.py
 - [x] Thực hiện Bước 2 (lọc `iso_code.notna()` và `year >= 2000`) trước Bước 3 (lấy mẫu `frac=0.89`, `random_state=306005389`) và xử lý đúng điều kiện `K == 0 -> K = 10`.
 - [x] Toàn bộ bảng tổng hợp và DataFrame có hậu tố `_306005389`, chạy lại từ đầu không báo lỗi và không còn giá trị thiếu ngoài ý muốn ở các cột vẽ biểu đồ (cột `gdp` giữ nguyên `NaN` có giải thích).
 - [x] Ghi chú thích (`# comment`) rõ ràng cho các bước chính và lưu lại bộ số `mean`, `median`, `std` trước/sau `np.log1p()`.
+
+## Phase 2 — Gate kiểm tra
+
+- [x] Xây dựng đối chiếu song song 5 nhóm biểu đồ (Seaborn/Matplotlib tĩnh `.png` + Plotly tương tác `.html`) trong `src/visualize_075306005389.py` và `notebooks/phase2.ipynb`.
+- [x] Toàn bộ biến biểu đồ mang hậu tố `_306005389`, tiêu đề ghi rõ `MSSV: 306005389 (075306005389) | K = 9`, trục X/Y đủ đơn vị (`TWh`, `kWh/người`, `MtCO2e`, `ln(1 + TWh)`) và chú giải không che khuất dữ liệu.
+- [x] Hoàn thiện phần Giải trình số liệu & Tư duy phản biện (Câu 1, Câu 2, Câu 3) khớp 100% với số liệu chạy từ mẫu `306005389`.

@@ -4,7 +4,13 @@ from pathlib import Path
 
 # Đường dẫn gốc của project (độc lập với thư mục hiện hành khi chạy script)
 BASE_DIR = Path(__file__).resolve().parent.parent
-RAW_DATA_PATH = BASE_DIR / "data" / "raw" / "owid-energy-data.csv"
+# Ưu tiên data/raw/owid-energy-data.csv; dự phòng trường hợp đặt chung thư mục gốc với notebook/script
+_RAW_CANDIDATES = [
+    BASE_DIR / "data" / "raw" / "owid-energy-data.csv",
+    BASE_DIR / "owid-energy-data.csv",
+    Path.cwd() / "owid-energy-data.csv",
+]
+RAW_DATA_PATH = next((p for p in _RAW_CANDIDATES if p.exists()), _RAW_CANDIDATES[0])
 PROCESSED_DIR = BASE_DIR / "data" / "processed"
 REPORTS_DIR = BASE_DIR / "reports"
 FIGURES_DIR = REPORTS_DIR / "figures"
