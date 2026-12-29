@@ -1,0 +1,7 @@
+numpy
+pandas
+matplotlib
+seaborn
+plotly
+# Tùy chọn (nếu cần trendline="ols" ở Phase 2):
+# statsmodels
