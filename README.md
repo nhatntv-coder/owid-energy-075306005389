@@ -63,5 +63,5 @@ python src/visualize_075306005389.py
 ## Phase 2 — Gate kiểm tra
 
 - [x] Xây dựng đối chiếu song song 5 nhóm biểu đồ (Seaborn/Matplotlib tĩnh `.png` + Plotly tương tác `.html`) trong `src/visualize_075306005389.py` và `notebooks/phase2.ipynb`.
-- [x] Toàn bộ biến biểu đồ mang hậu tố `_306005389`, tiêu đề ghi rõ `MSSV: 306005389 (075306005389) | K = 9`, trục X/Y đủ đơn vị (`TWh`, `kWh/người`, `MtCO2e`, `ln(1 + TWh)`) và chú giải không che khuất dữ liệu.
+- [x] Toàn bộ biến biểu đồ mang hậu tố `_306005389`, tiêu đề ghi rõ `MSSV: 075306005389 | K = 9`, trục X/Y đủ đơn vị (`TWh`, `kWh/người`, `MtCO2e`, `ln(1 + TWh)`) và chú giải không che khuất dữ liệu.
 - [x] Hoàn thiện phần Giải trình số liệu & Tư duy phản biện (Câu 1, Câu 2, Câu 3) khớp 100% với số liệu chạy từ mẫu `306005389`.
