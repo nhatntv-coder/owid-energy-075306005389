@@ -1,0 +1,101 @@
+{
+  "mssv_full": "075306005389",
+  "mssv_last9": 306005389,
+  "K": 9,
+  "frac": 0.89,
+  "min_year": 2000,
+  "selected_cols_count": 16,
+  "selected_cols": [
+    "country",
+    "year",
+    "iso_code",
+    "population",
+    "gdp",
+    "primary_energy_consumption",
+    "energy_per_capita",
+    "electricity_generation",
+    "greenhouse_gas_emissions",
+    "coal_electricity",
+    "gas_electricity",
+    "oil_electricity",
+    "hydro_electricity",
+    "nuclear_electricity",
+    "solar_electricity",
+    "wind_electricity"
+  ],
+  "trend_countries": [
+    "China",
+    "United States",
+    "India",
+    "Vietnam",
+    "Germany"
+  ],
+  "primary_energy_before_log1p": {
+    "mean": 703.4758803080308,
+    "median": 43.499,
+    "std": 3092.3706041633604,
+    "std_ddof1": 3092.7108550973458,
+    "skew": 9.501390091267718,
+    "min": 0.0,
+    "max": 48987.102,
+    "zero_count": 38
+  },
+  "primary_energy_after_log1p": {
+    "mean": 3.967255784647715,
+    "median": 3.7954667170095853,
+    "std": 2.362952088699538,
+    "std_ddof1": 2.363212082328393,
+    "skew": 0.2441896600890391,
+    "min": 0.0,
+    "max": 10.799332731281575
+  },
+  "energy_per_capita_median": 13868.741,
+  "percentile_low": 9,
+  "percentile_high": 91,
+  "primary_energy_percentiles": {
+    "low": 1.069,
+    "high": 1475.1864
+  },
+  "energy_per_capita_percentiles": {
+    "low": 804.54012,
+    "high": 66099.598
+  },
+  "energy_level_counts": {
+    "Cao": 2273,
+    "Thấp": 2272
+  },
+  "shapes": {
+    "raw": [
+      23232,
+      130
+    ],
+    "filtered": [
+      5418,
+      16
+    ],
+    "sampled": [
+      4822,
+      16
+    ],
+    "cleaned": [
+      4545,
+      19
+    ],
+    "top8": [
+      8,
+      7
+    ],
+    "trend5": [
+      108,
+      7
+    ],
+    "elec_sources": [
+      7,
+      4
+    ],
+    "corr_matrix": [
+      15,
+      15
+    ]
+  }
+}

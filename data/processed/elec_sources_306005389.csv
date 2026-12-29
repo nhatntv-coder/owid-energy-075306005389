@@ -1,0 +1,8 @@
+source_col,source_label,total_twh,share_pct
+coal_electricity,Than đá,192798.63,39.24801770147033
+gas_electricity,Khí tự nhiên,108125.97,22.011204045115104
+hydro_electricity,Thủy điện,80807.88,16.450060379880764
+nuclear_electricity,Hạt nhân,58221.310000000005,11.852112255583933
+oil_electricity,Dầu mỏ,24045.11,4.894863116578169
+wind_electricity,Điện gió,18059.62,3.6763968988878584
+solar_electricity,Điện mặt trời,9172.99,1.8673456024838473
